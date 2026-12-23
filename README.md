@@ -13,7 +13,13 @@
 doas apk add libx11 libx11-dev
 ```
 
-# Compile it;
+## Gentoo
+```sh
+doas emerge --ask x11-libs/libX11
+```
+
+# Compile it
 ```sh
 doas make install clean
 ```
+
